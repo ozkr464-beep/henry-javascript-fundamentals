@@ -7,6 +7,15 @@ Práctica académica de JavaScript desarrollada como parte de mi formación Full
 
 Comprender y aplicar los fundamentos de programación mediante ejercicios ejecutados en el navegador.
 
+## Demo en vivo
+
+Práctica publicada mediante GitHub Pages:
+
+[Ver JavaScript Fundamentals](https://ozkr464-beep.github.io/henry-javascript-fundamentals/)
+
+Abre las herramientas de desarrollo del navegador (F12),
+selecciona Console y revisa los resultados de los ejercicios.
+
 ## Contenido
 
 1. Variables con const y let
